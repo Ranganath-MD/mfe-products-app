@@ -26,4 +26,8 @@ export default defineConfig({
 		origin: "http://localhost:3002",
 		strictPort: true,
 	},
+	preview: {
+		port: 3002,
+		strictPort: true,
+	},
 });

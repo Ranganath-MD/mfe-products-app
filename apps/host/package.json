@@ -9,6 +9,7 @@
     "typecheck": "react-router typegen && tsc"
   },
   "dependencies": {
+    "@repo/shared": "workspace:*",
     "@module-federation/vite": "^1.25.4",
     "@react-router/node": "^8.5.3",
     "@react-router/serve": "^8.5.3",

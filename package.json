@@ -3,6 +3,7 @@
   "private": true,
   "scripts": {
     "build": "turbo run build",
+    "vercel:build": "pnpm --filter products build && pnpm --filter cart build && pnpm --filter host build && mkdir -p apps/host/build/client/remotes/products apps/host/build/client/remotes/cart && cp -R apps/products/dist/. apps/host/build/client/remotes/products/ && cp -R apps/cart/dist/. apps/host/build/client/remotes/cart/",
     "dev": "turbo run dev",
     "start": "turbo run start",
     "lint": "turbo run lint",

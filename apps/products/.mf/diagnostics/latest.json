@@ -1,0 +1,10 @@
+{
+  "latestErrorEvent": {
+    "code": "TYPE-001",
+    "message": "Failed to generate type declaration. Execute the below cmd to reproduce and fix the error. #TYPE-001\nargs: {\"cmd\":\"/Users/rangumd/.vite-plus/js_runtime/node/26.15.0/bin/node /Users/rangumd/Development/fe-apps/mfe-ecommerce-app/node_modules/.pnpm/typescript@7.0.2/node_modules/typescript/bin/tsc --project /Users/rangumd/Development/fe-apps/mfe-ecommerce-app/apps/products/node_modules/.federation/tsconfig.5808b1e8bccea73a4b6419bb27e55b77.json\"}\nView the docs to see how to solve: https://module-federation.io/guide/troubleshooting/type#type-001",
+    "args": {
+      "cmd": "/Users/rangumd/.vite-plus/js_runtime/node/26.15.0/bin/node /Users/rangumd/Development/fe-apps/mfe-ecommerce-app/node_modules/.pnpm/typescript@7.0.2/node_modules/typescript/bin/tsc --project /Users/rangumd/Development/fe-apps/mfe-ecommerce-app/apps/products/node_modules/.federation/tsconfig.5808b1e8bccea73a4b6419bb27e55b77.json"
+    },
+    "timestamp": 1796813319099
+  }
+}
